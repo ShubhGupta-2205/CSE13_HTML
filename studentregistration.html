@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=|, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        body {
+            background-color: #f3f5f2;
+        }
+        form {
+            font-family: "Ariel";
+            align-items: left;
+            margin: 50px 0 0 500px;
+            color: #34495e;
+            font-size: 30px;
+        }
+        h1 {
+            font-family: "Times New Roman", Times, serif;
+            align-items: left;
+            margin: 50px 0 0 500px;
+            color: #34495e;
+            font-size: 30px;
+        }
+        form > div > label:first-child {
+            display: inline-block;
+            width: 150px;
+        }
+        input, select {
+            font-size: 30px;
+            margin: 0 0 15px 0;
+        }
+                footer {
+            font-size: 24px;
+            color: rgb(255, 255, 255);
+            padding: 20px;
+            background-color: rgb(27, 27, 27);
+            background-size: cover;
+        }
+    </style>
+
+</head>
+<body>
+    <h1> STUDENTS REGISTRATION FORM</h1>
+    <form action="#">
+        <div>
+        <label for ="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Write your full name" required> <br>
+        </div>
+        <div>
+        <label for ="Email">Email:</label>
+        <input type="email" id="Email" name="Email" placeholder="example@example.com" required> <br>
+        </div>
+        <div>
+        <label for ="Password">Password:</label>
+        <input type="password" id="Password" name="Password" placeholder="Create a password" required> <br>
+        </div>
+        <div>
+        <label>Gender:</label>
+        <input type="radio" id="male" name="Gender" value="Male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="Gender" value="Female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="Gender" value="Other">
+        <label for="other">Other</label> <br>
+        </div>
+        <div>
+        <label for="Course">Course:</label>
+        <input type="radio" id="Btech" name="Course" value="Btech">
+        <label for="Btech">B.Tech</label>
+        <input type="radio" id="BCA" name="Course" value="BCA">
+        <label for="BCA">BCA</label>
+        <input type="radio" id="BBA" name="Course" value="BBA">
+        <label for="BBA">BBA</label> <br>
+        </div>
+        </div>
+        </div>
+        <div>
+        <label for ="Phone Number">Contact:</label>
+        <input type="tel" id="Phone Number" name="Phone Number" placeholder="Enter your phone number" required> <br>
+        </div>
+
+        <div>
+        <label for="Feedback?">Feedback:</label>
+        <input type="text" id="Feedback" name="Feedback" placeholder="Type your feedback" required> <br>
+        <input type="submit" value="Submit">
+        </div>
+    </form>
+
+<footer style="white-space: pre-wrap;"> Name: Shubh Gupta.
+Section: CSE-13.
+Admission NO. 2026B01010500
+Roll No. 48
+Github: <a href="https://github.com/ShubhGupta-2205/CSE13_HTML.git">ShubhGupta-2205</a>
+</footer>
+    
+</body>
+</html>
